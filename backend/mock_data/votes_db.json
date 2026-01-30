@@ -1,0 +1,42 @@
+[
+  {
+    "nullifier": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6",
+    "candidate_id": "candidate_001",
+    "timestamp": "1705315800.123456"
+  },
+  {
+    "nullifier": "b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7",
+    "candidate_id": "candidate_002",
+    "timestamp": "1705319100.234567"
+  },
+  {
+    "nullifier": "c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8",
+    "candidate_id": "candidate_001",
+    "timestamp": "1705321800.345678"
+  },
+  {
+    "nullifier": "d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9",
+    "candidate_id": "candidate_003",
+    "timestamp": "1705326300.456789"
+  },
+  {
+    "nullifier": "e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0",
+    "candidate_id": "candidate_002",
+    "timestamp": "1705329600.567890"
+  },
+  {
+    "nullifier": "f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1",
+    "candidate_id": "candidate_001",
+    "timestamp": "1705332900.678901"
+  },
+  {
+    "nullifier": "g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "candidate_id": "candidate_003",
+    "timestamp": "1705336200.789012"
+  },
+  {
+    "nullifier": "h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2g3",
+    "candidate_id": "candidate_002",
+    "timestamp": "1705339500.890123"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "election_id": "election_2024_presidential",
+  "election_name": "2024 Presidential Election",
+  "candidates": [
+    {
+      "id": "candidate_001",
+      "name": "John Smith"
+    },
+    {
+      "id": "candidate_002",
+      "name": "Sarah Johnson"
+    },
+    {
+      "id": "candidate_003",
+      "name": "Michael Chen"
+    }
+  ],
+  "start_time": "2024-01-15T08:00:00Z",
+  "end_time": "2024-01-15T20:00:00Z",
+  "active": true
+}

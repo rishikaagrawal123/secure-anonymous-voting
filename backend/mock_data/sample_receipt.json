@@ -1,0 +1,62 @@
+[
+  {
+    "receipt_id": "sample_receipt_001",
+    "nullifier": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6",
+    "merkle_proof": [
+      "b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7",
+      "c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8"
+    ],
+    "merkle_root": "d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9",
+    "election_id": "election_2024_presidential",
+    "candidate_id": "candidate_001",
+    "timestamp": "2024-01-15T10:30:00Z"
+  },
+  {
+    "receipt_id": "sample_receipt_002",
+    "nullifier": "e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8",
+    "merkle_proof": [
+      "f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9",
+      "g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0"
+    ],
+    "merkle_root": "h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1",
+    "election_id": "election_2024_presidential",
+    "candidate_id": "candidate_002",
+    "timestamp": "2024-01-15T11:15:00Z"
+  },
+  {
+    "receipt_id": "sample_receipt_003",
+    "nullifier": "i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9",
+    "merkle_proof": [
+      "j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0",
+      "k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1"
+    ],
+    "merkle_root": "l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+    "election_id": "election_2024_presidential",
+    "candidate_id": "candidate_001",
+    "timestamp": "2024-01-15T12:00:00Z"
+  },
+  {
+    "receipt_id": "sample_receipt_004",
+    "nullifier": "m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0",
+    "merkle_proof": [
+      "n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1",
+      "o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2"
+    ],
+    "merkle_root": "p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2g3",
+    "election_id": "election_2024_presidential",
+    "candidate_id": "candidate_003",
+    "timestamp": "2024-01-15T13:45:00Z"
+  },
+  {
+    "receipt_id": "sample_receipt_005",
+    "nullifier": "q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1",
+    "merkle_proof": [
+      "r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2",
+      "s9t0u1v2w3x4y5z6a7b8c9d0e1f2g3"
+    ],
+    "merkle_root": "t0u1v2w3x4y5z6a7b8c9d0e1f2g3h4",
+    "election_id": "election_2024_presidential",
+    "candidate_id": "candidate_002",
+    "timestamp": "2024-01-15T14:20:00Z"
+  }
+]
